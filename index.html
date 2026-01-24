@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Planilla de Inscripción Taekwon-Do Kai-Zen 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<button class="btn-descargar" onclick="window.print()">Descargar / Imprimir</button>
+
+<div class="hoja">
+
+  <!-- ENCABEZADO -->
+  <header class="encabezado">
+
+    <div class="titulo">
+      <h1>TAEKWON-DO<br>KAI-ZEN</h1>
+      <h2>PLANILLA DE INSCRIPCIÓN</h2>
+      <h3>2026</h3>
+      
+    </div>
+
+    
+  
+  
+
+    <!-- Área de foto -->
+<div id="foto-area" onclick="document.getElementById('foto-input').click();" style="width:100px; height: 100px;border:2px solid black; display:flex; align-items:center; justify-content:center; cursor:pointer; background-color:#f9f9f9;">
+  <span id="foto-texto">📷 FOTO</span>
+  <img id="foto-preview" style="display:none; max-width:100%; max-height:100%;" />
+</div>
+<input type="file" id="foto-input" accept="image/*" style="display:none;" onchange="mostrarFoto(event)">
+
+<script>
+  function mostrarFoto(event) {
+    const archivo = event.target.files[0];
+    if (archivo) {
+      const preview = document.getElementById('foto-preview');
+      const texto = document.getElementById('foto-texto');
+      preview.src = URL.createObjectURL(archivo);
+      preview.style.display = 'block';
+      texto.style.display = 'none';
+    }
+  }
+</script>
+
+  </header>
+
+  <!-- DATOS PERSONALES -->
+  <section>
+    <h4>DATOS PERSONALES</h4>
+
+    <div class="fila">
+      <label>Apellidos:</label><input class="campo">
+      <label>Nombres:</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>Domicilio:</label><textarea class="campo" rows="1"></textarea>
+    </div>
+
+    <div class="fila">
+      <label>Localidad:</label><input class="campo">
+      <label>Cód. Post.:</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>Tel/Cel:</label><input class="campo">
+      <label>Tel/Cel (2):</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>E-mail:</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>Fecha de Nacimiento:</label><input class="campo">
+      <label>D.N.I.:</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>Ocupación:</label><input class="campo">
+    </div>
+  </section>
+
+  <!-- PADRES -->
+  <section>
+    <div class="fila">
+      <label>Padre (Nombre y Apellido):</label><input class="campo">
+      <label>Tel:</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>Madre (Nombre y Apellido):</label><input class="campo">
+      <label>Tel:</label><input class="campo">
+    </div>
+  </section>
+
+  <!-- EMERGENCIA -->
+  <section>
+    <h4>EL ALUMNO SERÁ RETIRADO POR / EN CASO DE EMERGENCIA LLAMAR A</h4>
+
+    <div class="fila">
+      <label>Nombre y Apellido:</label><input class="campo">
+      <label>D.N.I.:</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>Teléfono:</label><input class="campo">
+      <label>Relación / Parentesco:</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>Nombre y Apellido:</label><input class="campo">
+      <label>D.N.I.:</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>Teléfono:</label><input class="campo">
+      <label>Relación / Parentesco:</label><input class="campo">
+    </div>
+  </section>
+
+  <!-- INFO ADICIONAL -->
+  <section>
+    <h4>INFORMACIÓN ADICIONAL</h4>
+
+    <div class="fila">
+      <label>Fecha de Ingreso:</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>Lugar de Práctica:</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>¿Qué lo llevó a realizar la práctica?</label>
+      <textarea class="campo" rows="1"></textarea>
+    </div>
+
+    <div class="fila">
+      <label>ID:</label><input class="campo">
+    </div>
+  </section>
+
+  <!-- SALUD -->
+  <section>
+    <h4>ANEXO I - ESTADO DE SALUD</h4>
+
+    <div class="fila">
+      <label>¿Tiene asistencia médica?</label><input class="campo">
+      <label>Obra social:</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>Hospital de referencia:</label><input class="campo">
+      <label>Teléfonos:</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>Grupo sanguíneo:</label><input class="campo">
+    </div>
+
+    <div class="fila">
+      <label>Otros detalles de salud:</label>
+      <textarea class="campo" rows="1"></textarea>
+    </div>
+  </section>
+
+<footer style="display:flex; justify-content:space-between; margin-top:30px;">
+   <img src="unnamed.png" alt="Imagen inferior izquierda" width="120" style="border:2px solid black;"> 
+   <img src="aatim.png" alt="Imagen inferior derecha" width="120" style="border:2px solid black;"> 
+</footer>
+</div>
+
+
+</body>
+</html>
